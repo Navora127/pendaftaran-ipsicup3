@@ -1,0 +1,6 @@
+service-account.json.json
+node_modules/
+.DS_Store
+.env
+dist/
+build/
